@@ -1,0 +1,23 @@
+PASSWORD SECURITY AUDIT REPORT
+==============================
+
+Password: admin
+Strength: Weak
+Entropy: 23.50
+
+Password: test
+Strength: Weak
+Entropy: 18.80
+
+Password: password
+Strength: Weak
+Entropy: 37.60
+
+Password: admin123
+Strength: Weak
+Entropy: 37.60
+
+Recommendations:
+- Use minimum 12 characters
+- Avoid dictionary words
+- Use uppercase, lowercase, numbers & symbols

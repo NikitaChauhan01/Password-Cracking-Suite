@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Password Cracking Suite</title>
+</head>
+<body>
+    <h2>Password Strength Analyzer</h2>
+
+    <form method="post">
+        <input type="text" name="password" placeholder="Enter password" required>
+        <button type="submit">Analyze</button>
+    </form>
+
+    {% if result %}
+        <hr>
+        <p><b>Password:</b> {{ result.password }}</p>
+        <p><b>Strength:</b> {{ result.strength }}</p>
+        <p><b>Entropy:</b> {{ result.entropy }}</p>
+        <p><b>SHA-256 Hash:</b> {{ result.hash }}</p>
+    {% endif %}
+</body>
+</html>
